@@ -1,0 +1,36 @@
+.cardBackground{
+    justify-content: center;
+    align-items: center;
+    width: 170px;
+    gap: 20px;
+    color: #000000;
+    border: 2px solid;
+    border-radius: 20px;
+    transition: 200ms ease-in-out;   
+}
+.cardBackground:hover{
+    transition:  scale(1.7);
+}
+
+.cardImage{
+    
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 250px;
+}
+
+.cardName{
+    justify-content: center;
+    align-items: center;
+}
+
+.cardki{
+    justify-content: center;
+    align-items: center;
+}   
+
+.cardRace{
+    justify-content: center;
+    align-items: center;
+}
